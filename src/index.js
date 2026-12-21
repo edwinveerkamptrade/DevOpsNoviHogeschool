@@ -44,6 +44,14 @@ app.get('/', async (req, res) => {
 });
 
 /**
+ * GET /about
+ * Application information
+ */
+app.get('/about', (req, res) => {
+  res.json({ name: 'dotNOVI', version: '1.0.0' });
+});
+
+/**
  * 404 handler
  */
 app.use((req, res) => {
